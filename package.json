@@ -1,0 +1,26 @@
+{
+  "name": "project-object-skill",
+  "version": "0.1.0",
+  "description": "Agent skill for skills.sh - session memory that compounds with standards injection",
+  "main": "SKILL.md",
+  "scripts": {
+    "test": "node scripts/standards-loader.js ."
+  },
+  "keywords": [
+    "agent-skill",
+    "skills-sh",
+    "session-memory",
+    "standards",
+    "claude-code",
+    "cursor",
+    "ai-agent",
+    "context"
+  ],
+  "author": "Equilateral AI <hello@equilateral.ai>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Equilateral-AI/project-object-skill.git"
+  },
+  "homepage": "https://github.com/Equilateral-AI/project-object-skill"
+}
