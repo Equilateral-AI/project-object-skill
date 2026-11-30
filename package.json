@@ -1,6 +1,6 @@
 {
   "name": "project-object-skill",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Agent skill for skills.sh - session memory that compounds with standards injection",
   "main": "SKILL.md",
   "scripts": {
