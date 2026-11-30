@@ -39,12 +39,13 @@ project-object init
 
 ## Standards
 
-To add standards injection, create `.standards/yaml/` in your project with YAML rule files, or use community standards:
+To add standards injection, create a directory in your project for reviewed YAML rule files. No package installation is required:
 
 ```bash
-npm install @equilateral/agents
-npx equilateral-agents init --standards
+mkdir -p .standards/yaml
 ```
+
+Add files using the [Standards Schema Reference](references/STANDARDS-SCHEMA.md), or review and copy applicable YAML files from the [Open Core standards library](https://github.com/Equilateral-AI/equilateral-agents-open-core/tree/main/.standards/yaml).
 
 ### Community Standards
 
@@ -65,7 +66,7 @@ This skill provides static session memory and standards. For adaptive learning t
 ## Related
 
 - [@equilateral_ai/project-object](https://github.com/Equilateral-AI/project-object) - The npm package with Claude Code hooks
-- [equilateral-agents](https://github.com/Equilateral-AI/equilateral-agents-open-core) - Open standards library
+- [Open Core standards library](https://github.com/Equilateral-AI/equilateral-agents-open-core/tree/main/.standards/yaml) - Curated YAML rules
 - [Community Standards](https://github.com/Equilateral-AI/EquilateralAgents-Community-Standards) - Community-contributed patterns (PRs welcome)
 - [MindMeld](https://mindmeld.dev) - Adaptive learning loop for AI agents
 
